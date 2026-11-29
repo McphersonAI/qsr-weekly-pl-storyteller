@@ -44,6 +44,8 @@ The skill then produces:
 - trend analysis over time
 - optional monthly rollups and year-over-year comparisons
 
+By default, the skill analyzes the current report in-session. The host’s own conversation retention policy still applies. Optional history requires a verified store-specific destination and explicit consent after disclosure of access, fields, retention and deletion. You can disable history at any time. Existing records follow their disclosed retention schedule. Comparisons use available authorized figures, including figures you provide in the current session.
+
 ## Why it matters
 
 Most operators can read a spreadsheet. Far fewer can turn that spreadsheet into a clear operational decision.
